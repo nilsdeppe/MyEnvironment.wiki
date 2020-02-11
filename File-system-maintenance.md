@@ -1,0 +1,4 @@
+- To limit space of journal logs, edit the line `SystemMaxUse=` in `/etc/systemd/journald.conf`
+- To purge or limit the logs once you can run: `journalctl --vacuum-size=500M`
+- Docker images take up endless amounts of space, so remove those periodically
+- Singularity caches images in `/root/.singularity/cache/oci`
