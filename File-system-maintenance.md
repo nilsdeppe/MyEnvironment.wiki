@@ -3,3 +3,4 @@
 - To purge or limit the logs once you can run: `journalctl --vacuum-size=500M`
 - Docker images take up endless amounts of space, so remove those periodically
 - Singularity caches images in `/root/.singularity/cache/oci`
+- Be sure to check `/opt` since some large packages (like the Inter compilers, etc.) install or store files there
