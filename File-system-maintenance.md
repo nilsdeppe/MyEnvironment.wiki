@@ -1,3 +1,4 @@
+- To get a list of files and sort by size you can run `ls | xargs du -sh | sort -h` If you have spaces in the names you can change the delimiter of by running `ls | xargs -d '\n' du -sh | sort -h`
 - To limit space of journal logs, edit the line `SystemMaxUse=` in `/etc/systemd/journald.conf`
 - To purge or limit the logs once you can run: `journalctl --vacuum-size=500M`
 - Docker images take up endless amounts of space, so remove those periodically
