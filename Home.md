@@ -4,7 +4,7 @@ Things I always need to install:
 - Google Chrome
 - Dropbox
 - Slack
--
+- Signal
 
 From command line:
 ```
