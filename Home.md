@@ -7,6 +7,7 @@ Things I always need to install:
 - Dropbox
 - Slack
 - Signal
+- Spotify
 
 From command line:
 ```
@@ -46,3 +47,10 @@ sudo apt-get install -y gnome-tweaks
 - Top Bar:
   - Battery Percentage: `On`
   - Seconds: `On`
+
+## Settings
+- Keyboard Shortcuts:
+  - Move to workspace above: `Ctrl+Alt+P`
+  - Move to workspace below: `Ctrl+Alt+N`
+  - Switch applications: `Alt+Tab`
+  - Switch windows: `Super+Tab`
