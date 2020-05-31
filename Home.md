@@ -8,6 +8,7 @@ Things I always need to install:
 - Slack
 - Signal
 - Spotify
+- Private Internet Access: https://www.privateinternetaccess.com/pages/download
 
 From command line:
 ```shell
