@@ -1,0 +1,22 @@
+Things I always need to install:
+- Google Chrome
+- Dropbox
+
+From command line:
+```
+sudo apt-get update -y
+sudo apt-get install -y gcc g++ gfortran \
+                          gdb git cmake autoconf \
+                          libopenblas-dev liblapack-dev \
+                          libhdf5-dev hdf5-tools \
+                          libgsl0-dev \
+                          clang-6.0 clang-8 clang-9 \
+                          clang-10 clang-format-10 clang-tidy-10 \
+                          wget libncurses-dev \
+                          lcov cppcheck \
+                          libboost-dev libboost-program-options-dev \
+                          libboost-thread-dev libboost-tools-dev libssl-dev \
+                          libbenchmark-dev
+sudo add-apt-repository universe && sudo apt-get update -y
+sudo apt-get install -y curl python3-pip python-is-python3 python3-numpy python3-ipython python3-scipy python3-h5py
+```
