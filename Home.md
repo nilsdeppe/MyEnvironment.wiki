@@ -36,7 +36,7 @@ sudo apt-get install -y zsh
 sudo apt-get install fonts-powerline
 sudo apt-get install jupyter # For Jupyter/iPython notebooks
 sudo apt-get install -y gnome-tweaks
-sudo apt-get install -y emacs tmux
+sudo apt-get install -y emacs tmux xsel
 ```
 
 ## Gnome tweaks
@@ -69,3 +69,6 @@ sudo apt-get install -y emacs tmux
   ```bash
   systemctl --user enable --now emacs
   ```
+
+## tmux
+- Install https://github.com/thewtex/tmux-mem-cpu-load/
