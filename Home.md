@@ -59,7 +59,9 @@ sudo apt-get install -y emacs
   - Switch windows: `Super+Tab`
 
 ## Emacs
-A systemd unit is included in Emacs 26.1. The unit is installed with Emacs, but it must be enabled after installing Emacs:
-```bash
-systemctl --user enable --now emacs
-```
+- Build YCMD in `~/Research/ycmd`
+- Symlink `.emacs.el`
+- A systemd unit is included in Emacs 26.1. The unit is installed with Emacs, but it must be enabled after installing Emacs:
+  ```bash
+  systemctl --user enable --now emacs
+  ```
