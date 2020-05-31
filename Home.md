@@ -26,6 +26,8 @@ sudo apt-get install -y curl python3-pip python-is-python3 python3-numpy \
                         python3-ipython python3-scipy python3-h5py
 sudo apt-get install -y texlive-base texlive-latex-recommended texlive \
                         texlive-latex-extra texlive-science texlive-pstricks
+sudo apt-get install -y ccache doxygen libc++-dev libc++1 libc++abi-dev
+sudo apt-get update -y && sudo apt-get install -y libjemalloc2 libjemalloc-dev
 sudo apt-get install -y zsh
 # Then just install ZSH and overwrite `~.zshrc` with the one from the repo
 ```
