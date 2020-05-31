@@ -10,7 +10,7 @@ Things I always need to install:
 - Spotify
 
 From command line:
-```
+```shell
 sudo apt-get update -y
 sudo apt-get install -y gcc g++ gfortran \
                           gdb git cmake autoconf \
@@ -57,3 +57,9 @@ sudo apt-get install -y emacs
   - Move to workspace below: `Ctrl+Alt+N`
   - Switch applications: `Alt+Tab`
   - Switch windows: `Super+Tab`
+
+## Emacs
+A systemd unit is included in Emacs 26.1. The unit is installed with Emacs, but it must be enabled after installing Emacs:
+```bash
+systemctl --user enable --now emacs
+```
