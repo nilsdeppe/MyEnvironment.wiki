@@ -50,6 +50,10 @@ sudo apt-get install -y emacs
 - Top Bar:
   - Battery Percentage: `On`
   - Seconds: `On`
+- Startup Applications:
+  - Dropbox
+  - Google Chrome
+  - Signal
 
 ## Settings
 - Keyboard Shortcuts:
