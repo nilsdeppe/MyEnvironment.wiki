@@ -72,3 +72,4 @@ sudo apt-get install -y emacs tmux xsel
 
 ## tmux
 - Install https://github.com/thewtex/tmux-mem-cpu-load/
+- Need a fresh clone of tmux plugin manager, tpm: `git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm`
