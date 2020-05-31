@@ -1,5 +1,7 @@
 Welcome to the MyEnvironment wiki!
 
+## Installs
+
 Things I always need to install:
 - Google Chrome
 - Dropbox
@@ -30,4 +32,17 @@ sudo apt-get install -y ccache doxygen libc++-dev libc++1 libc++abi-dev
 sudo apt-get update -y && sudo apt-get install -y libjemalloc2 libjemalloc-dev
 sudo apt-get install -y zsh
 # Then just install ZSH and overwrite `~.zshrc` with the one from the repo
+sudo apt-get install -y gnome-tweaks
 ```
+
+## Gnome tweaks
+- Fonts:
+  - Scaling Factor: `1.25`
+- Keyboard & Mouse:
+  - Emacs Input: `On`
+  - Additional Layout Options:
+    - Caps Lock Behavior: `Caps Lock is also a Ctrl`
+    - Alt/Win key behavior: `Alt is swapped with Win`
+- Top Bar:
+  - Battery Percentage: `On`
+  - Seconds: `On`
