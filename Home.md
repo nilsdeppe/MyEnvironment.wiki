@@ -75,3 +75,16 @@ sudo apt-get install -y linux-tools-common linux-tools-generic lm-sensors
 ## tmux
 - Install https://github.com/thewtex/tmux-mem-cpu-load/
 - Need a fresh clone of tmux plugin manager, tpm: `git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm`
+
+## Nautilus
+- To have Documents go to the Dropbox and disable desktop:
+  ```
+  #XDG_DESKTOP_DIR="$HOME/Desktop"
+  XDG_DOWNLOAD_DIR="$HOME/Downloads"
+  XDG_TEMPLATES_DIR="$HOME/Templates"
+  XDG_PUBLICSHARE_DIR="$HOME/Dropbox/Public"
+  XDG_DOCUMENTS_DIR="$HOME/Dropbox/Documents"
+  #XDG_MUSIC_DIR="$HOME/Music"
+  XDG_PICTURES_DIR="$HOME/Pictures"
+  #XDG_VIDEOS_DIR="$HOME/Videos"
+  ```
