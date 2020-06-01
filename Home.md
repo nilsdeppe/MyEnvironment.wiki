@@ -97,3 +97,15 @@ sudo apt-get install -y libevdev-dev libudev-dev qt5-default
   tlmgr install bbold --verify-repo=none
   ```
   if you get a `verify_checksum: -5` then the repo is not correctly checked, likely because PGP key is wrong. That's why there's the `--verify-repo=none`
+
+## Dolphin
+- To get the GC adapter to work:
+
+  Open `/etc/udev/rules.d/51-gcadapter.rules`
+
+  Add:
+  ```
+  SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTRS{idVendor}=="057e", ATTRS{idProduct}=="0337", MODE="0666"
+  ```
+
+  Reboot
