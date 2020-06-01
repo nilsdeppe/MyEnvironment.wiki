@@ -90,6 +90,7 @@ sudo apt-get install -y libevdev-dev libudev-dev qt5-default
   XDG_PICTURES_DIR="$HOME/Pictures"
   #XDG_VIDEOS_DIR="$HOME/Videos"
   ```
+- Have files and folders intermixed: `Preferences` -> `Views` -> `Sort` -> uncheck `Sort folders before files`
 
 ## LaTeX
 - Install additional things from CTAN using `tlmgr`:
