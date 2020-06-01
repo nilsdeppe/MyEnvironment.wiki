@@ -39,6 +39,7 @@ sudo apt-get install jupyter # For Jupyter/iPython notebooks
 sudo apt-get install -y gnome-tweaks
 sudo apt-get install -y emacs tmux xsel
 sudo apt-get install -y linux-tools-common linux-tools-generic lm-sensors
+sudo apt-get install -y htop
 ```
 
 ## Gnome tweaks
