@@ -5,7 +5,7 @@ Welcome to the MyEnvironment wiki!
 Things I always need to install:
 - Google Chrome
 - Dropbox
-- Slack Install from website so you don't get the snap version
+- Slack (Install from website so you don't get the snap version)
 - Signal
 - Spotify
 - Private Internet Access: https://www.privateinternetaccess.com/pages/download
