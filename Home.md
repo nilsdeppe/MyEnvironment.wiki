@@ -88,3 +88,10 @@ sudo apt-get install -y linux-tools-common linux-tools-generic lm-sensors
   XDG_PICTURES_DIR="$HOME/Pictures"
   #XDG_VIDEOS_DIR="$HOME/Videos"
   ```
+
+## LaTeX
+- Install additional things from CTAN using `tlmgr`:
+  ```
+  tlmgr install bbold --verify-repo=none
+  ```
+  if you get a `verify_checksum: -5` then the repo is not correctly checked, likely because PGP key is wrong. That's why there's the `--verify-repo=none`
