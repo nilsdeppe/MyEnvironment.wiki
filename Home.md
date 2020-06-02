@@ -138,3 +138,4 @@ sudo pip3 install thefuck
   */charm_*/multicore-linux64-clang
   *__pycache__
   ```
+- Preferences: Zoom: `150%`
