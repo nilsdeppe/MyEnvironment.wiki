@@ -110,3 +110,13 @@ sudo apt-get install -y darktable
   ```
 
   Reboot
+
+## Insync
+- Ignore rules:
+  ```
+  *build_*
+  *.o
+  */charm_*/multicore-linux64-gcc
+  */charm_*/multicore-linux64-clang
+  *__pycache__
+  ```
