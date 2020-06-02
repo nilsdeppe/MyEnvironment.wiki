@@ -54,6 +54,7 @@ sudo pip3 install thefuck
 - Top Bar:
   - Battery Percentage: `On`
   - Seconds: `On`
+  - Weekday: `On`
 - Startup Applications:
   - Dropbox
   - Google Chrome
