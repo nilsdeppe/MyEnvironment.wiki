@@ -7,7 +7,7 @@ Things I always need to install:
 - Dropbox
 - Slack (Install from website so you don't get the snap version)
 - Signal
-- Spotify
+- Spotify (Install from website PPA to avoid snap)
 - Private Internet Access: https://www.privateinternetaccess.com/pages/download
 
 From command line:
