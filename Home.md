@@ -3,10 +3,10 @@ Welcome to the MyEnvironment wiki!
 ## Installs
 
 Things I always need to install:
-- Google Chrome
+- Google Chrome (Need to install deb from website)
 - Dropbox
 - Slack (Install from website so you don't get the snap version)
-- Signal
+- Signal (Install from website PPA to avoid snap)
 - Spotify (Install from website PPA to avoid snap)
 - Private Internet Access: https://www.privateinternetaccess.com/pages/download
 
