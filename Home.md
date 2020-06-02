@@ -57,7 +57,10 @@ sudo pip3 install thefuck
 - Startup Applications:
   - Dropbox
   - Google Chrome
+  - Insync
   - Signal
+  - Slack
+  - Private Internet Access
 
 ## Settings
 - Keyboard Shortcuts:
