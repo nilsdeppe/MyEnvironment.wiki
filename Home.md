@@ -73,6 +73,21 @@ sudo apt-get install -y darktable
   ```bash
   systemctl --user enable --now emacs
   ```
+- To have the option to connect to the Emacs daemon as the "Default Application" in the file browser add the file `~/.local/share/applications/EmacsGuiDaemon.desktop` with:
+  ```
+  #!/usr/bin/env xdg-open
+  [Desktop Entry]
+  Version=1.0
+  Terminal=false
+  Name=Emacs Daemon (GUI)
+  GenericName=Text Editor
+  Comment=View and edit files
+  MimeType=text/english;text/plain;text/x-makefile;text/x-c++hdr;text/x-c++src;text/x-chdr;text/x-csrc;text/x-java;text/x-moc;text/x-pascal;text/x-tcl;text/x-tex;application/x-shellscript;text/x-c;text/x-c++/x-python;
+  Exec=/usr/bin/emacsclient -c -a "/usr/bin/emacs" %F
+  Type=Application
+  Terminal=false
+  Categories=Utility;Development;TextEditor;
+  ```
 
 ## tmux
 - Install https://github.com/thewtex/tmux-mem-cpu-load/
