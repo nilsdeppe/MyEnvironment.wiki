@@ -18,7 +18,6 @@ sudo apt-get install -y gcc g++ gfortran \
                         libopenblas-dev liblapack-dev \
                         libhdf5-dev hdf5-tools \
                         libgsl0-dev \
-                        clang-6.0 clang-8 clang-9 \
                         clang-10 clang-format-10 clang-tidy-10 \
                         wget libncurses-dev \
                         lcov cppcheck \
