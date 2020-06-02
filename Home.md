@@ -79,7 +79,7 @@ sudo apt-get install -y libevdev-dev libudev-dev qt5-default
 - Need a fresh clone of tmux plugin manager, tpm: `git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm`
 
 ## Nautilus
-- To have Documents go to the Dropbox and disable desktop:
+- To have Documents go to the Dropbox and disable desktop edit `~/.config/user-dirs.dirs` with:
   ```
   #XDG_DESKTOP_DIR="$HOME/Desktop"
   XDG_DOWNLOAD_DIR="$HOME/Downloads"
