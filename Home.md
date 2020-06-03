@@ -119,11 +119,11 @@ sudo pip3 install thefuck
   #XDG_DESKTOP_DIR="$HOME/Desktop"
   XDG_DOWNLOAD_DIR="$HOME/Downloads"
   XDG_TEMPLATES_DIR="$HOME/Templates"
-  XDG_PUBLICSHARE_DIR="$HOME/Dropbox/Public"
-  XDG_DOCUMENTS_DIR="$HOME/Dropbox/Documents"
-  #XDG_MUSIC_DIR="$HOME/Music"
-  XDG_PICTURES_DIR="$HOME/Pictures"
-  #XDG_VIDEOS_DIR="$HOME/Videos"
+  XDG_PUBLICSHARE_DIR="$HOME/GoogleDrive/Public"
+  XDG_DOCUMENTS_DIR="$HOME/GoogleDrive/Documents"
+  #XDG_MUSIC_DIR="$HOME/GoogleDrive/Music"
+  XDG_PICTURES_DIR="$HOME/GoogleDrive/Pictures"
+  #XDG_VIDEOS_DIR="$HOME/GoogleDrive/Videos"
   ```
 - Have files and folders intermixed: `Preferences` -> `Views` -> `Sort` -> uncheck `Sort folders before files`
 
