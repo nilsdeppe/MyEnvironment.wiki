@@ -92,6 +92,22 @@ sudo pip3 install thefuck
   Terminal=false
   Categories=Utility;Development;TextEditor;
   ```
+- To get GPG pinentry working on Debian/Ubuntu you need to build pinentry yourself.
+  This is easy to do, e.g. http://www.linuxfromscratch.org/blfs/view/svn/general/pinentry.html
+  The following configure command is reasonable:
+  ```
+  ./configure --prefix=/usr/local --enable-pinentry-tty --enable-inside-emacs=yes --enable-pinentry-gtk2=yes
+  ```
+  Then you need to update `~/.gnupg/gpg-agent.conf` to have
+  ```
+  pinentry-program /usr/local/bin/pinentry
+  allow-emacs-pinentry
+  ```
+  and run
+  ```
+  gpgconf --reload gpg-agent
+  ```
+  to reload the GPG agent.
 
 ## tmux
 - Install https://github.com/thewtex/tmux-mem-cpu-load/
