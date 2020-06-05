@@ -9,6 +9,7 @@ Things I always need to install:
 - Signal (Install from website PPA to avoid snap)
 - Spotify (Install from website PPA to avoid snap)
 - Private Internet Access: https://www.privateinternetaccess.com/pages/download
+- Docker (follow official instructions from website)
 
 From command line:
 ```shell
@@ -156,3 +157,10 @@ sudo pip3 install thefuck
   *__pycache__
   ```
 - Preferences: Zoom: `150%`
+
+## Docker
+- To use Docker with out sudo:
+  - `sudo groupadd docker`
+  - `sudo gpasswd -a $USER docker`
+  - Logout/in, restart, or run `newgrp docker`
+- Logging into Docker Hub do `docker login`, which will ask you for your username and password.
