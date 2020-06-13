@@ -136,6 +136,10 @@ sudo pip3 install thefuck
   if you get a `verify_checksum: -5` then the repo is not correctly checked, likely because PGP key is wrong. That's why there's the `--verify-repo=none`
 
 ## Dolphin
+- Best built from scratch so that Vulkan can be used. Need:
+  ```
+  sudo apt install git cmake ffmpeg libavcodec-dev libevdev-dev libusb-1.0-0-dev libavformat-dev libswscale-dev libsfml-dev libminiupnpc-dev libmbedtls-dev curl libhidapi-dev libwxbase3.0-dev libwxgtk3.0-gtk3-dev libpangocairo-1.0-0 libgtk2.0-dev libbluetooth-dev qt5-default qtbase5-private-dev libudev-dev libfmt-dev libasound2-dev
+  ```
 - To get the GC adapter to work:
 
   Open `/etc/udev/rules.d/51-gcadapter.rules`
