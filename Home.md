@@ -42,6 +42,7 @@ sudo apt-get install -y linux-tools-common linux-tools-generic lm-sensors
 sudo apt-get install -y htop
 sudo apt-get install -y darktable
 sudo pip3 install thefuck
+sudo apt install vlc
 ```
 
 ## Gnome tweaks
