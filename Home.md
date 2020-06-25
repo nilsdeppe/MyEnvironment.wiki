@@ -111,6 +111,12 @@ sudo apt install vlc
   ```
   to reload the GPG agent.
 
+## ccache
+- Edit `~/.ccache/ccache.conf` to be:
+   ```
+   max_size = 40G
+   ```
+
 ## tmux
 - Install https://github.com/thewtex/tmux-mem-cpu-load/
 - Need a fresh clone of tmux plugin manager, tpm: `git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm`
