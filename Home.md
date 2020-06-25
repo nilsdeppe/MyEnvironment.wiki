@@ -182,6 +182,7 @@ sudo apt install vlc
   *__pycache__
   ```
 - Preferences: Zoom: `150%`
+
   Preferences: Uncheck `Anonymously send usage data to Insync` otherwise the app seems to have trouble syncing when using PIA mace to prevent contacting of ad sites
 
 ## Docker
