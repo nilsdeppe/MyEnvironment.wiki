@@ -117,6 +117,20 @@ sudo apt install vlc
    max_size = 40G
    ```
 
+## CTags and GNU Global
+- Need to install universal CTags from scratch
+- Need to install GNU Global from scratch, e.g.
+   ````
+   wget http://tamacom.com/global/global-6.6.4.tar.gz
+   tar xzf global-6.6.4.tar.gz
+   cd ./global-6.6.4
+   ./configure --with-universal-ctags=/usr/local/bin/ctags --prefix=/usr/local/
+   make
+   sudo make install
+   cd ..
+   rm -rf ./global-6.6.4 ./global-6.6.4.tar.gz
+   ```
+
 ## tmux
 - Install https://github.com/thewtex/tmux-mem-cpu-load/
 - Need a fresh clone of tmux plugin manager, tpm: `git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm`
