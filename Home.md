@@ -43,6 +43,7 @@ sudo apt-get install -y htop
 sudo apt-get install -y darktable
 sudo pip3 install thefuck
 sudo apt install vlc
+sudo apt install gufw # Install gui for Uncomplicated Firewall
 ```
 
 ## Gnome tweaks
@@ -191,3 +192,6 @@ sudo apt install vlc
   - `sudo gpasswd -a $USER docker`
   - Logout/in, restart, or run `newgrp docker`
 - Logging into Docker Hub do `docker login`, which will ask you for your username and password.
+
+## Uncomplicated Firewall
+- Open the GUI app and enable
