@@ -24,26 +24,20 @@ sudo apt-get install -y gcc g++ gfortran \
                         lcov cppcheck \
                         libboost-dev libboost-program-options-dev \
                         libboost-thread-dev libboost-tools-dev libssl-dev \
-                        libbenchmark-dev
-sudo add-apt-repository universe && sudo apt-get update -y
+                        libbenchmark-dev \
+sudo add-apt-repository universe && sudo apt-get update -y \
 sudo apt-get install -y curl python3-pip python-is-python3 python3-numpy \
-                        python3-ipython python3-scipy python3-h5py
+                        python3-ipython python3-scipy python3-h5py \
 sudo apt-get install -y texlive-base texlive-latex-recommended texlive \
-                        texlive-latex-extra texlive-science texlive-pstricks
-sudo apt-get install -y ccache doxygen libc++-dev libc++1 libc++abi-dev
-sudo apt-get update -y && sudo apt-get install -y libjemalloc2 libjemalloc-dev
-sudo apt-get install -y zsh
+                        texlive-latex-extra texlive-science texlive-pstricks \
+sudo apt-get install -y ccache doxygen libc++-dev libc++1 libc++abi-dev \
+sudo apt-get update -y && sudo apt-get install -y libjemalloc2 libjemalloc-dev \
+sudo apt-get install -y zsh \
 # Then just install ZSH and overwrite `~.zshrc` with the one from the repo
-sudo apt-get install fonts-powerline
-sudo apt-get install jupyter # For Jupyter/iPython notebooks
-sudo apt-get install -y gnome-tweaks
-sudo apt-get install -y emacs tmux xsel ripgrep
-sudo apt-get install -y linux-tools-common linux-tools-generic lm-sensors
-sudo apt-get install -y htop
-sudo apt-get install -y darktable
+sudo apt-get install -y fonts-powerline jupyter gnome-tweaks emacs tmux xsel \
+                        ripgrep linux-tools-common linux-tools-generic \
+                        lm-sensors htop darktable vlc gufw
 sudo pip3 install thefuck
-sudo apt install vlc
-sudo apt install gufw # Install gui for Uncomplicated Firewall
 ```
 
 ## Gnome tweaks
