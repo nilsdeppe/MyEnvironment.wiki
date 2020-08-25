@@ -67,6 +67,8 @@ sudo pip3 install thefuck
   - Move to workspace below: `Ctrl+Alt+N`
   - Switch applications: `Alt+Tab`
   - Switch windows: `Super+Tab`
+- Displays
+  - Enable `Night Light`
 
 ## Emacs
 - Build YCMD in `~/Research/ycmd`
