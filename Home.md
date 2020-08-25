@@ -42,8 +42,6 @@ sudo pip3 install thefuck
 ```
 
 ## Gnome tweaks
-- Fonts:
-  - Scaling Factor: `1.25`
 - Keyboard & Mouse:
   - Emacs Input: `On`
   - Additional Layout Options:
@@ -69,6 +67,8 @@ sudo pip3 install thefuck
   - Switch windows: `Super+Tab`
 - Displays
   - Enable `Night Light`
+- Universal Access
+  - `Always Show Universal Access Menu` (Use for "Large Text" on HiDPI displays)
 
 ## Emacs
 - Build YCMD in `~/Research/ycmd`
