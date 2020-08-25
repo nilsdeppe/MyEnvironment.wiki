@@ -37,7 +37,7 @@ sudo apt-get install -y zsh \
 # Then just install ZSH and overwrite `~.zshrc` with the one from the repo
 sudo apt-get install -y fonts-powerline jupyter gnome-tweaks emacs tmux xsel \
                         ripgrep linux-tools-common linux-tools-generic \
-                        lm-sensors htop darktable vlc gufw
+                        lm-sensors htop darktable vlc gufw \
 sudo pip3 install thefuck
 ```
 
