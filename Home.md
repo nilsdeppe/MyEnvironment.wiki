@@ -198,11 +198,37 @@ sudo pip3 install thefuck
 
 ## SpECTRE
 - Install LIBXSMM https://github.com/hfp/libxsmm/
+  ```
+  sudo make install PREFIX=/usr/local -j4
+  ```
 - Install Catch https://github.com/catchorg/Catch2
+  ```
+  sudo mv catch.hpp /usr/local/include
+  ```
 - Install Blaze https://bitbucket.org/blaze-lib/blaze/
+  ```
+  sudo mv blaze /usr/local/include
+  ````
 - Install libsharp https://github.com/Libsharp/libsharp
+  ```
+  autoconf
+  ./configure --enable-pic
+  make -j4
+  sudo mv ./auto/lib/* /usr/local/lib
+  sudo mv ./auto/include/* /usr/local/include
+  ```
 - Install brigand https://github.com/edouarda/brigand
+  ```
+  sudo mv brigand /usr/include
+  ```
 - Install yamlcpp https://github.com/jbeder/yaml-cpp
+  ```
+  mkdir build
+  cd ./build
+  cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local -DYAML_BUILD_SHARED_LIBS=ON ..
+  make -j6
+  sudo make install
+  ```
 - `pip3 install beautifulsoup4 pybtex`
 
 ## Docker
