@@ -85,7 +85,7 @@ sudo pip3 install thefuck
 - To have the option to connect to the Emacs daemon as the "Default Application" in the file browser add the file `~/.local/share/applications/EmacsGuiDaemon.desktop` with:
   ```
   #!/usr/bin/env xdg-open
-  [Desktop Entry]
+  [Desktop Entry]@geoffrey4444 can you review this?
   Version=1.0
   Terminal=false
   Name=Emacs Daemon (GUI)
@@ -212,7 +212,7 @@ sudo pip3 install thefuck
 - Install libsharp https://github.com/Libsharp/libsharp
   ```
   autoconf
-  ./configure --enable-pic
+  ./configure --enable-pic --disable-omp
   make -j4
   sudo mv ./auto/lib/* /usr/local/lib
   sudo mv ./auto/include/* /usr/local/include
