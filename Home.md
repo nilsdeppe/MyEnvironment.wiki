@@ -71,6 +71,10 @@ sudo pip3 install thefuck
 - Universal Access
   - `Always Show Universal Access Menu` (Use for "Large Text" on HiDPI displays)
 
+## ZSH
+- Set up oh-my-zsh
+- Symlink .zshrc file from MyEnv directory
+
 ## Emacs
 - Build YCMD in `~/Research/ycmd`
 - Symlink `.emacs.el`
