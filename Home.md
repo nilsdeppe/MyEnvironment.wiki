@@ -25,7 +25,7 @@ sudo apt-get install -y gcc g++ gfortran \
                         lcov cppcheck \
                         libboost-dev libboost-program-options-dev \
                         libboost-thread-dev libboost-tools-dev libssl-dev \
-                        libbenchmark-dev \
+                        libbenchmark-dev curl \
 sudo add-apt-repository universe && sudo apt-get update -y \
 sudo apt-get install -y curl python3-pip python-is-python3 python3-numpy \
                         python3-ipython python3-scipy python3-h5py \
