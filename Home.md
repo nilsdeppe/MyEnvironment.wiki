@@ -196,6 +196,12 @@ sudo pip3 install thefuck
 
   Preferences: Uncheck `Anonymously send usage data to Insync` otherwise the app seems to have trouble syncing when using PIA mace to prevent contacting of ad sites
 
+## SpECTRE
+- Install LIBXSMM https://github.com/hfp/libxsmm/
+- Install Catch https://github.com/catchorg/Catch2
+- Install Blaze https://bitbucket.org/blaze-lib/blaze/
+- Install
+
 ## Docker
 - To use Docker with out sudo:
   - `sudo groupadd docker`
