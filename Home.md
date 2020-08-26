@@ -212,7 +212,7 @@ sudo pip3 install thefuck
 - Install libsharp https://github.com/Libsharp/libsharp
   ```
   autoconf
-  ./configure --enable-pic --disable-omp
+  ./configure --enable-pic --disable-openmp
   make -j4
   sudo mv ./auto/lib/* /usr/local/lib
   sudo mv ./auto/include/* /usr/local/include
