@@ -141,6 +141,10 @@ sudo pip3 install thefuck
 ## tmux
 - Install https://github.com/thewtex/tmux-mem-cpu-load/
 - Need a fresh clone of tmux plugin manager, tpm: `git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm`
+- Use `M-[ i` to install plugins
+- Use `M-[ u` to update plugins
+- Use `M-: resize-pane -x 105` to resize panes
+- Use `M-: select-layout even-horizontal` to evenly distribute panes horizontally
 
 ## Nautilus
 - To have Documents go to the Dropbox and disable desktop edit `~/.config/user-dirs.dirs` with:
