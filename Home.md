@@ -201,7 +201,9 @@ sudo pip3 install thefuck
 - Install Catch https://github.com/catchorg/Catch2
 - Install Blaze https://bitbucket.org/blaze-lib/blaze/
 - Install libsharp https://github.com/Libsharp/libsharp
-- Install 
+- Install brigand https://github.com/edouarda/brigand
+- Install yamlcpp https://github.com/jbeder/yaml-cpp
+- `pip3 install beautifulsoup4 pybtex`
 
 ## Docker
 - To use Docker with out sudo:
