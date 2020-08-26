@@ -200,7 +200,8 @@ sudo pip3 install thefuck
 - Install LIBXSMM https://github.com/hfp/libxsmm/
 - Install Catch https://github.com/catchorg/Catch2
 - Install Blaze https://bitbucket.org/blaze-lib/blaze/
-- Install
+- Install libsharp https://github.com/Libsharp/libsharp
+- Install 
 
 ## Docker
 - To use Docker with out sudo:
