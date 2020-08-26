@@ -99,6 +99,10 @@ sudo pip3 install thefuck
   ```
 - To get GPG pinentry working on Debian/Ubuntu you need to build pinentry yourself.
   This is easy to do, e.g. http://www.linuxfromscratch.org/blfs/view/svn/general/pinentry.html
+  First install the dependencies:
+  ```
+  sudo apt install libassuan-dev libgpg-error-dev
+  ```
   The following configure command is reasonable:
   ```
   ./configure --prefix=/usr/local --enable-pinentry-tty --enable-inside-emacs=yes --enable-pinentry-gtk2=yes
@@ -123,7 +127,7 @@ sudo pip3 install thefuck
 ## CTags and GNU Global
 - Need to install universal CTags from scratch
 - Need to install GNU Global from scratch, e.g.
-   ````
+   ```
    wget http://tamacom.com/global/global-6.6.4.tar.gz
    tar xzf global-6.6.4.tar.gz
    cd ./global-6.6.4
