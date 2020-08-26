@@ -53,7 +53,7 @@ sudo pip3 install thefuck
   - Seconds: `On`
   - Weekday: `On`
 - Startup Applications:
-  - Dropbox
+  - ~Dropbox~
   - Google Chrome
   - Insync
   - Signal
