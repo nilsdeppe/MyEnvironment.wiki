@@ -11,6 +11,7 @@ Things I always need to install:
 - Spotify (Install from website PPA to avoid snap)
 - Private Internet Access: https://www.privateinternetaccess.com/pages/download
 - Docker (follow official instructions from website)
+- Ultimate Hacking Keyboard Agent https://github.com/UltimateHackingKeyboard/agent/
 
 From command line:
 ```shell
