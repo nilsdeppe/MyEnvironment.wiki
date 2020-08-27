@@ -35,7 +35,6 @@ sudo apt-get install -y texlive-base texlive-latex-recommended texlive \
 sudo apt-get install -y ccache doxygen libc++-dev libc++1 libc++abi-dev && \
 sudo apt-get update -y && sudo apt-get install -y libjemalloc2 libjemalloc-dev && \
 sudo apt-get install -y zsh \
-# Then just install ZSH and overwrite `~.zshrc` with the one from the repo
 sudo apt-get install -y fonts-powerline jupyter gnome-tweaks emacs tmux xsel \
                         ripgrep linux-tools-common linux-tools-generic \
                         lm-sensors htop darktable vlc gufw && \
