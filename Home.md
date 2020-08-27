@@ -242,3 +242,6 @@ sudo pip3 install thefuck
 
 ## Mosh
 - Install mosh from the git repo: https://mosh.org/#getting
+
+## Early OOM Killer
+- https://github.com/nilsdeppe/MyEnvironment/wiki/Swapping-and-OOM
