@@ -15,7 +15,7 @@ Things I always need to install:
 
 From command line:
 ```shell
-sudo apt-get update -y
+sudo apt-get update -y && \
 sudo apt-get install -y gcc g++ gfortran \
                         gdb git cmake autoconf \
                         libopenblas-dev liblapack-dev \
