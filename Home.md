@@ -239,3 +239,6 @@ sudo pip3 install thefuck
 
 ## Uncomplicated Firewall
 - Open the GUI app and enable
+
+## Mosh
+- Install mosh from the git repo: https://mosh.org/#getting
