@@ -245,3 +245,7 @@ sudo pip3 install thefuck
 
 ## Early OOM Killer
 - https://github.com/nilsdeppe/MyEnvironment/wiki/Swapping-and-OOM
+
+## Singularity
+- https://github.com/hpcng/singularity/blob/master/INSTALL.md
+- When building images specify the tmp `SINGULARITY_TMPDIR=~/tmp SINGULARITY_CACHEDIR=~/tmp` to avoid having singularity dump data into a hidden directory.
