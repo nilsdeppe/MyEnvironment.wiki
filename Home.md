@@ -58,6 +58,8 @@ sudo pip3 install thefuck
   - Signal
   - Slack
   - Private Internet Access
+- Appearance
+  - Applications: `Yaru-dark` (or some other dark theme)
 
 ## Settings
 - Keyboard Shortcuts:
