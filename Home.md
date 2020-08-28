@@ -185,6 +185,7 @@ sudo pip3 install thefuck
   Reboot
 
 ## Insync
+- Install `insync-nautilus` to get file browser integration
 - Ignore rules:
   ```
   *build_*
