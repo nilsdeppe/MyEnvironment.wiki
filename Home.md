@@ -23,7 +23,7 @@ sudo apt-get install -y gcc g++ gfortran \
                         libgsl0-dev \
                         clang-10 clang-format-10 clang-tidy-10 \
                         wget libncurses-dev \
-                        lcov cppcheck \
+                        lcov cppcheck ninja-build \
                         libboost-dev libboost-program-options-dev \
                         libboost-thread-dev libboost-tools-dev libssl-dev \
                         libbenchmark-dev curl protobuf-compiler libprotobuf-dev && \
