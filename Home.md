@@ -17,7 +17,7 @@ From command line:
 ```shell
 sudo apt-get update -y && \
 sudo apt-get install -y gcc g++ gfortran \
-                        gdb git cmake autoconf \
+                        gdb git autoconf \
                         libopenblas-dev liblapack-dev \
                         libhdf5-dev hdf5-tools \
                         libgsl0-dev \
@@ -40,6 +40,17 @@ sudo apt-get install -y fonts-powerline jupyter gnome-tweaks emacs tmux xsel \
                         lm-sensors htop darktable vlc gufw && \
 sudo pip3 install thefuck
 ```
+
+## CMake
+- In order to use CMake with `ninja-build` we need to build the latest version of CMake from source.
+- ```
+  wget https://github.com/Kitware/CMake/archive/v3.18.2.tar.gz
+  tar xf  v3.18.2.tar.gz
+  cd cmake
+  ./bootstrap
+  make -j4
+  sudo make install
+  ```
 
 ## Gnome tweaks
 - Keyboard & Mouse:
