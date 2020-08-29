@@ -116,6 +116,11 @@ sudo pip3 install thefuck
   rm -rf ~/snap
   sudo rm -rf /snap /var/snap /var/lib/snapd
   ```
+- If you want the gnome/ubuntu app store but without snap do:
+  ```
+  sudo apt install gnome-software
+  sudo apt purge snapd
+  ```
 
 ## ZSH
 - Set up oh-my-zsh
