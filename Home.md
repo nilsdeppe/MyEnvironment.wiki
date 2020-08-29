@@ -295,6 +295,9 @@ sudo pip3 install thefuck
 
 ## Mosh
 - Install mosh from the git repo: https://mosh.org/#getting
+- Open SSH port (22 TCP, in only) on firewall (could use a non-standard port for extra security)
+- Open UDP port for mosh (60000 UDP, in only) on firewall (I use 60000)
+- Run `mosh -p 60000 SERVER` to connect.
 
 ## Early OOM Killer
 - https://github.com/nilsdeppe/MyEnvironment/wiki/Swapping-and-OOM
