@@ -114,9 +114,7 @@ sudo pip3 install thefuck
 - Remove straggler directories and files
   ```
   rm -rf ~/snap
-  sudo rm -rf /snap
-  sudo rm -rf /var/snap
-  sudo rm -rf /var/lib/snapd
+  sudo rm -rf /snap /var/snap /var/lib/snapd
   ```
 
 ## ZSH
