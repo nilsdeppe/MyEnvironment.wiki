@@ -37,7 +37,7 @@ sudo apt-get update -y && sudo apt-get install -y libjemalloc2 libjemalloc-dev &
 sudo apt-get install -y zsh && \
 sudo apt-get install -y fonts-powerline jupyter gnome-tweaks emacs tmux xsel \
                         ripgrep linux-tools-common linux-tools-generic \
-                        lm-sensors htop darktable vlc gufw && \
+                        lm-sensors htop darktable vlc gufw sshfs && \
 sudo pip3 install thefuck
 ```
 
