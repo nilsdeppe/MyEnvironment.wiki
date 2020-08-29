@@ -78,6 +78,7 @@ sudo pip3 install thefuck
   - Move to workspace below: `Ctrl+Alt+N`
   - Switch applications: `Alt+Tab`
   - Switch windows: `Super+Tab`
+  - Lock screen: `Ctrl+Alt+L`
 - Displays
   - Enable `Night Light`
 - Universal Access
