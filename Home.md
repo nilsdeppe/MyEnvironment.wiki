@@ -84,6 +84,41 @@ sudo pip3 install thefuck
 - Universal Access
   - `Always Show Universal Access Menu` (Use for "Large Text" on HiDPI displays)
 
+## Removing snap
+- The snap system and store basically results in running apps installed via a snap in containers. It's much better to get a PPA to install from or to build from source. I also had `snapd` use 100% CPU a few times, which was rather annoying.
+- Run
+  ```
+  snap list
+  ```
+  which will give you a list of all the snaps installed.
+- Run
+  ```
+  sudo snap remove snap-store
+  sudo snap remove gtk-common-themes
+  sudo snap remove gnome-3-34-1804
+  sudo snap remove core18
+  ```
+  If there are other snaps installed, remove them too. Note that you can't remove the snap `core` in this step.
+- Stop the daemon:
+  ```
+  sudo systemctl stop snapd
+  ```
+  and then unmount every directory inside `/snap/core` by running
+  ```
+  sudo umount /snap/core/xyz
+  ```
+- Purge snap:
+  ```
+  sudo apt purge snapd
+  ```
+- Remove straggler directories and files
+  ```
+  rm -rf ~/snap
+  sudo rm -rf /snap
+  sudo rm -rf /var/snap
+  sudo rm -rf /var/lib/snapd
+  ```
+
 ## ZSH
 - Set up oh-my-zsh
 - Symlink .zshrc file from MyEnv directory
