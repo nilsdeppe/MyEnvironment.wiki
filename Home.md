@@ -301,7 +301,7 @@ sudo pip3 install thefuck
 - Run `mosh -p 60000 SERVER` to connect.
 - Unlike SSH, you can't forward SSH keys with Mosh. This is intentional and the way SSH actually forwards SSH keys is spooky. Your private key is effectively copied to the remote server and **anyone** with root access on that machine can access your private key. To forward SSH keys for use with Mosh there is [Guardian Agent](https://github.com/StanfordSNR/guardian-agent). While still fairly young and not nearly as well-vetted as Mosh, it is still much safer than SSH key forwarding. Every time the remote server needs to access your SSH keys you will be requested to approve on your local machine. Without your approval there is no access to the private key(s).
 
-  Another option is that if your using Mosh to connect to a work desktop which has SSH keys is to simply add the SSH keys to your session. This is done by running `ssh-add`.
+  Another option is that if you're using Mosh to connect to a work desktop which has SSH keys is to simply add the SSH keys to your session. This is done by running `ssh-add`.
 
 ## Early OOM Killer
 - https://github.com/nilsdeppe/MyEnvironment/wiki/Swapping-and-OOM
