@@ -273,7 +273,7 @@ sudo pip3 install thefuck
   ```
   sudo mv brigand /usr/include
   ```
-- Install yamlcpp https://github.com/jbeder/yaml-cpp
+- Install yamlcpp https://github.com/jbeder/yaml-cpp (install 0.6.3 since the latest develop causes a test to fail in SpECTRE)
   ```
   mkdir build
   cd ./build
