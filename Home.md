@@ -37,10 +37,9 @@ sudo apt-get update -y && sudo apt-get install -y libjemalloc2 libjemalloc-dev &
 sudo apt-get install -y zsh && \
 sudo apt-get install -y fonts-powerline jupyter gnome-tweaks emacs tmux xsel \
                         ripgrep linux-tools-common linux-tools-generic \
-                        lm-sensors htop darktable vlc gufw sshfs && \
-sudo pip3 install thefuck && \
-sudo apt-get -y update && sudo apt-get -y install python3-matplotlib python3-numpy \
-                        python3-scipy
+                        lm-sensors htop darktable vlc gufw sshfs python3-numpy \
+                        python3-scipy python3-matplotlib && \
+sudo pip3 install thefuck python-language-server
 ```
 
 ## CMake
