@@ -74,6 +74,9 @@ sudo pip3 install thefuck python-language-server plotnine
   - Applications: `Yaru-dark` (or some other dark theme)
 
 ## Settings
+- Appearance:
+  - Auto-hide the dock: on
+  - Icon size: really tiny
 - Keyboard Shortcuts:
   - Move to workspace above: `Ctrl+Alt+P`
   - Move to workspace below: `Ctrl+Alt+N`
