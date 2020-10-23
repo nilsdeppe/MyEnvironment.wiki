@@ -279,6 +279,9 @@ sudo pip3 install thefuck python-language-server plotnine
   ```
 - Install yamlcpp https://github.com/jbeder/yaml-cpp (install 0.6.3 since the latest develop causes a test to fail in SpECTRE)
   ```
+  wget https://github.com/jbeder/yaml-cpp/archive/yaml-cpp-0.6.3.tar.gz && \
+  tar xf yaml-cpp-0.6.3.tar.gz && \
+  cd yaml-cpp-yaml-cpp-0.6.3 && \
   mkdir build && \
   cd ./build && \
   cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local -DYAML_BUILD_SHARED_LIBS=ON .. && \
