@@ -267,10 +267,10 @@ sudo pip3 install thefuck python-language-server plotnine
   ````
 - Install libsharp https://github.com/Libsharp/libsharp
   ```
-  autoconf
-  ./configure --enable-pic --disable-openmp
-  make -j4
-  sudo mv ./auto/lib/* /usr/local/lib
+  autoconf && \
+  ./configure --enable-pic --disable-openmp && \
+  make -j4 && \
+  sudo mv ./auto/lib/* /usr/local/lib && \
   sudo mv ./auto/include/* /usr/local/include
   ```
 - Install brigand https://github.com/edouarda/brigand
@@ -279,10 +279,10 @@ sudo pip3 install thefuck python-language-server plotnine
   ```
 - Install yamlcpp https://github.com/jbeder/yaml-cpp (install 0.6.3 since the latest develop causes a test to fail in SpECTRE)
   ```
-  mkdir build
-  cd ./build
-  cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local -DYAML_BUILD_SHARED_LIBS=ON ..
-  make -j6
+  mkdir build && \
+  cd ./build && \
+  cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local -DYAML_BUILD_SHARED_LIBS=ON .. && \
+  make -j6 && \
   sudo make install
   ```
 - `pip3 install beautifulsoup4 pybtex`
