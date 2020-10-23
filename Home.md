@@ -181,6 +181,15 @@ sudo pip3 install thefuck python-language-server plotnine
 
 ## CTags and GNU Global
 - Need to install universal CTags from scratch
+  ```
+  git clone git@github.com:universal-ctags/ctags.git && \
+  cd ctags && \
+  autogen.sh && \
+  ./configure && \
+  make -j4 && \
+  sudo make install && \
+  cd .. && rm -rf ./ctags
+  ```
 - Need to install GNU Global from scratch, e.g.
    ```
    wget http://tamacom.com/global/global-6.6.4.tar.gz && \
