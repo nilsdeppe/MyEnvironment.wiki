@@ -184,7 +184,7 @@ sudo pip3 install thefuck python-language-server plotnine
   ```
   git clone git@github.com:universal-ctags/ctags.git && \
   cd ctags && \
-  autogen.sh && \
+  ./autogen.sh && \
   ./configure && \
   make -j4 && \
   sudo make install && \
