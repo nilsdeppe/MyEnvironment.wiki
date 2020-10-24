@@ -126,6 +126,11 @@ sudo pip3 install thefuck python-language-server plotnine
   sudo apt purge snapd
   ```
 
+## Nautilus (Ubuntu file manager)
+- Zoom: `50%`
+- `Preferences` -> `Views` -> `Sort` -> disable `Sort folders before files`
+- `Preferences` -> `List Columns` -> `Modified -- Time`
+
 ## Terminal
 - Profile -> Text -> Initial terminal size: 81 columns x 24 rows
 - Custom font size monospace 9
