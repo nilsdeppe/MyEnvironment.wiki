@@ -199,8 +199,8 @@ sudo pip3 install thefuck python-language-server plotnine
 - Need to install GNU Global from scratch, e.g.
    ```
    wget http://tamacom.com/global/global-6.6.5.tar.gz && \
-   tar xzf global-6.6.4.tar.gz && \
-   cd ./global-6.6.4 && \
+   tar xzf global-6.6.5.tar.gz && \
+   cd ./global-6.6.5 && \
    ./configure --with-universal-ctags=/usr/local/bin/ctags --prefix=/usr/local/ && \
    make -j4 && \
    sudo make install && \
