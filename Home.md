@@ -126,6 +126,11 @@ sudo pip3 install thefuck python-language-server plotnine
   sudo apt purge snapd
   ```
 
+## Terminal
+- Profile -> Text -> Initial terminal size: 81 columns x 24 rows
+- Custom font size 10
+- Colors: Built-in schemes: white on black (you might need to set cursor color to white+white to have the cursor show up...)
+
 ## ZSH
 - Set up oh-my-zsh
 - Symlink .zshrc file from MyEnv directory
