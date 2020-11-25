@@ -142,7 +142,7 @@ sudo pip3 install thefuck python-language-server plotnine
 - Symlink .zshrc file from MyEnv directory
 
 ## Emacs
-- Build YCMD in `~/Research/ycmd`
+- Build YCMD in `~/Research/ycmd` https://github.com/ycm-core/ycmd
 - Symlink `.emacs.el`
 - A systemd unit is included in Emacs 26.1. The unit is installed with Emacs, but it must be enabled after installing Emacs:
   ```bash
