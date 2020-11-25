@@ -21,7 +21,7 @@ sudo apt-get install -y gcc g++ gfortran \
                         libopenblas-dev liblapack-dev \
                         libhdf5-dev hdf5-tools \
                         libgsl0-dev \
-                        clang-10 clang-format-10 clang-tidy-10 \
+                        clang clangd clang-format clang-tidy \
                         wget libncurses-dev \
                         lcov cppcheck ninja-build \
                         libboost-dev libboost-program-options-dev \
