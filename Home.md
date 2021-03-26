@@ -5,7 +5,7 @@ Welcome to the MyEnvironment wiki!
 Things I always need to install:
 - ~Google Chrome (Need to install deb from website)~ I use Firefox because privacy is good.
 - ~Dropbox~
-- InSync from website https://www.insynchq.com/
+- InSync from website https://www.insynchq.com/ Note that there's Nautilus integration when clicking "Packages" in the download mini window
 - Slack (Install from website so you don't get the snap version)
 - Signal (Install from website PPA to avoid snap)
 - Spotify (Install from website PPA to avoid snap)
