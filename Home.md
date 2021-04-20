@@ -338,3 +338,8 @@ sudo pip3 install thefuck python-language-server plotnine
 ## Singularity
 - https://github.com/hpcng/singularity/blob/master/INSTALL.md
 - When building images specify the tmp `SINGULARITY_TMPDIR=~/tmp SINGULARITY_CACHEDIR=~/tmp` to avoid having singularity dump data into a hidden directory.
+
+## Generating Videos with ffmpeg/avconv
+```
+ $ ffmpeg -r 30 -f image2 -i MassDensity.%03d.png -vcodec libx264 -crf 25 -pix_fmt yuv420p MassDensity.mp4
+```
