@@ -343,3 +343,7 @@ sudo pip3 install thefuck python-language-server plotnine
 ```
  $ ffmpeg -r 30 -f image2 -i MassDensity.%03d.png -vcodec libx264 -crf 25 -pix_fmt yuv420p MassDensity.mp4
 ```
+Where:
+```
+-r: FPS
+```
