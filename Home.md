@@ -43,6 +43,16 @@ sudo apt-get install -y fonts-powerline jupyter gnome-tweaks emacs tmux xsel \
 sudo pip3 install thefuck python-language-server plotnine
 ```
 
+### On macOS use homebrew
+```
+brew install tmux ccache emacs gpg python
+```
+Then manage python packages through `pip3`.
+
+Emacs daemon is started by running `brew services start emacs` and can be restarted using `brew services restart emacs`
+
+Clang comes as part of Apple's command line developer tools.
+
 ## CMake
 - In order to use CMake with `ninja-build` we need to build the latest version of CMake from source.
 - ```
