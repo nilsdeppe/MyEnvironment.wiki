@@ -49,7 +49,7 @@ brew install tmux ccache emacs gpg python
 ```
 Then manage python packages through `pip3`.
 
-Emacs daemon is started by running `brew services start emacs` and can be restarted using `brew services restart emacs`
+Emacs daemon is started by running `brew services start emacs` and can be restarted using `brew services restart emacs`. This doesn't seem to correctly load the ZSH paths and environment first, though.
 
 Clang comes as part of Apple's command line developer tools.
 
