@@ -305,7 +305,7 @@ Clang comes as part of Apple's command line developer tools.
   ```
 - Install brigand https://github.com/edouarda/brigand
   ```
-  sudo mv brigand /usr/include
+  sudo mv brigand /usr/local/include
   ```
 - Install yamlcpp https://github.com/jbeder/yaml-cpp (install 0.6.3 since the latest develop causes a test to fail in SpECTRE)
   ```
