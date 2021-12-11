@@ -160,7 +160,7 @@ Clang comes as part of Apple's command line developer tools.
 - To have the option to connect to the Emacs daemon as the "Default Application" in the file browser add the file `~/.local/share/applications/EmacsGuiDaemon.desktop` with:
   ```
   #!/usr/bin/env xdg-open
-  [Desktop Entry]@geoffrey4444 can you review this?
+  [Desktop Entry]
   Version=1.0
   Terminal=false
   Name=Emacs Daemon (GUI)
