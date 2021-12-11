@@ -9,7 +9,7 @@
 
   I changed `/etc/default/earlyoom` to have:
   ```
-  EARLYOOM_ARGS="-r 60 -m 10 -s 40,40 --prefer '(^|/usr/bin/)(clang|gcc|g++).*'"
+  EARLYOOM_ARGS="-r 60 -m 10 -s 40,40 --avoid '(^|/)(init|Xorg|ssh)$' --prefer '(^|/usr/bin/)(clang|gcc|g++).*'"
   ```
   Then run
   ```
