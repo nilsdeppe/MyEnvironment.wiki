@@ -305,7 +305,7 @@ Clang comes as part of Apple's command line developer tools.
   ```
 - Install brigand https://github.com/edouarda/brigand
   ```
-  sudo mv brigand /usr/local/include
+  sudo mv include/brigand /usr/local/include
   ```
 - Install yamlcpp https://github.com/jbeder/yaml-cpp (install 0.6.3 since the latest develop causes a test to fail in SpECTRE)
   ```
@@ -318,7 +318,7 @@ Clang comes as part of Apple's command line developer tools.
   make -j6 && \
   sudo make install
   ```
-- `pip3 install beautifulsoup4 pybtex`
+- `pip3 install beautifulsoup4 pybtex yapf==0.29.0`
 
 ## Docker
 - To use Docker with out sudo:
