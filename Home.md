@@ -3,8 +3,7 @@ Welcome to the MyEnvironment wiki!
 ## Installs
 
 Things I always need to install:
-- ~Google Chrome (Need to install deb from website)~ I use Firefox because privacy is good.
-- ~Dropbox~
+- I use Firefox because privacy is good.
 - InSync from website https://www.insynchq.com/ Note that there's Nautilus integration when clicking "Packages" in the download mini window
 - Slack (Install from website so you don't get the snap version)
 - Signal (Install from website PPA to avoid snap)
@@ -76,8 +75,6 @@ Clang comes as part of Apple's command line developer tools.
   - Seconds: `On`
   - Weekday: `On`
 - Startup Applications:
-  - ~Dropbox~
-  - Google Chrome
   - Insync
   - Signal
   - Slack
