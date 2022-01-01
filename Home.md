@@ -45,7 +45,7 @@ sudo pip3 install thefuck python-language-server plotnine
 
 ### On macOS use homebrew
 ```
-brew install tmux ccache emacs gpg python
+brew install tmux ccache emacs gpg python id3v2
 ```
 Then manage python packages through `pip3`.
 
@@ -149,6 +149,28 @@ Clang comes as part of Apple's command line developer tools.
 ## ZSH
 - Set up oh-my-zsh
 - Symlink .zshrc file from MyEnv directory
+
+## SSH Agent
+Using systemd an ssh-agent can be run as a daemon, meaning that you don't have to always retype the SSH key passwords even if you are using the machine only via the terminal. Add the following to `~/.config/systemd/user/ssh-agent.service`
+```
+[Unit]
+Description=SSH key agent
+
+[Service]
+Type=forking
+Environment=SSH_AUTH_SOCK=%t/ssh-agent.socket
+ExecStart=/usr/bin/ssh-agent -a $SSH_AUTH_SOCK
+[Install]
+WantedBy=default.target
+```
+Then run:
+```
+systemctl --user enable ssh-agent && systemctl --user start ssh-agent
+```
+To automatically add keys to the agent (makes life easier since then you don't need to manually do `ssh-add`), make sure `~/.ssh/config` has:
+```
+AddKeysToAgent  yes
+```
 
 ## Emacs
 - Build YCMD in `~/Research/ycmd` https://github.com/ycm-core/ycmd
