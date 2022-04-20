@@ -9,7 +9,7 @@ Things I always need to install:
 - Signal (Install from website PPA to avoid snap)
 - Spotify (Install from website PPA to avoid snap)
 - Private Internet Access: https://www.privateinternetaccess.com/pages/download
-- Docker (follow official instructions from website)
+- Docker (follow official instructions from [website](https://docs.docker.com/engine/install/ubuntu/))
 - Ultimate Hacking Keyboard Agent https://github.com/UltimateHackingKeyboard/agent/
 
 From command line:
