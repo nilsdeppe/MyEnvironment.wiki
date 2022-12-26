@@ -307,7 +307,7 @@ AddKeysToAgent  yes
 ## SpECTRE
 - Install LIBXSMM https://github.com/hfp/libxsmm/
   ```
-  sudo make install PREFIX=/usr/local -j4
+  sudo make install PREFIX=/usr/local AVX=2 OPT=3 -j4
   ```
 - Install Catch https://github.com/catchorg/Catch2
   ```
