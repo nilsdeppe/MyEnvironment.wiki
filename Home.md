@@ -331,7 +331,9 @@ AddKeysToAgent  yes
   ```
 - Install brigand https://github.com/edouarda/brigand
   ```
-  sudo mv include/brigand /usr/local/include
+  mkdir build && cd build && \
+  cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local && \
+  sudo make install -j4
   ```
 - Install yamlcpp https://github.com/jbeder/yaml-cpp (install 0.6.3 since the latest develop causes a test to fail in SpECTRE)
   ```
@@ -345,6 +347,12 @@ AddKeysToAgent  yes
   sudo make install
   ```
 - `pip3 install beautifulsoup4 pybtex yapf==0.29.0`
+- Install xsimd https://github.com/xtensor-stack/xsimd
+  ```
+  mkdir build && cd build && \
+  cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local && \
+  sudo make install -j4
+  ```
 
 ## Docker
 - To use Docker with out sudo:
