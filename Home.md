@@ -311,11 +311,15 @@ AddKeysToAgent  yes
   ```
 - Install Catch https://github.com/catchorg/Catch2
   ```
-  sudo mv catch.hpp /usr/local/include
+  mkdir build && cd build && \
+  cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local && \
+  sudo make install -j4
   ```
 - Install Blaze https://bitbucket.org/blaze-lib/blaze/
   ```
-  sudo mv blaze /usr/local/include
+  mkdir build && cd build && \
+  cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local && \
+  sudo make install -j4
   ````
 - Install libsharp https://github.com/Libsharp/libsharp
   ```
