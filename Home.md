@@ -215,6 +215,13 @@ AddKeysToAgent  yes
   ```
   to reload the GPG agent.
 
+  You may need to run:
+  ```
+  export GPG_TTY=$(tty)
+  gpg-connect-agent updatestartuptty /bye >/dev/null
+  ```
+  if you get errors about unsupported `xterm-color256` when running with `gpg --verbose --import`
+
 ## ccache
 - Edit `~/.ccache/ccache.conf` to be:
    ```
