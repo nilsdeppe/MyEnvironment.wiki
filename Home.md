@@ -172,6 +172,16 @@ To automatically add keys to the agent (makes life easier since then you don't n
 AddKeysToAgent  yes
 ```
 
+### SSH Multiplexing
+This allows you to only have to do 2FA once and other SSH connections can piggyback on an existing connection. Add the following to your `~/.ssh/config`:
+```
+# Enable multiplexing so that you only need to enter your credentials on the
+# first connection.
+Host *
+  ControlMaster auto
+  ControlPath /tmp/ssh-%r@%h:%p
+```
+
 ## Emacs
 - Build YCMD in `~/Research/ycmd` https://github.com/ycm-core/ycmd
 - Symlink `.emacs.el`
